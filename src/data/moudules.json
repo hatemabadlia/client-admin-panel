@@ -1,0 +1,153 @@
+{
+  "pharmacie": {
+    "1": [
+      "Chimie générale",
+      "Chimie organique",
+      "Cytologie",
+      "Embryologie",
+      "Histologie",
+      "Biomathématique",
+      "Physique",
+      "Biologie végétale",
+      "Anatomie",
+      "Physiologie",
+      "Langue Française",
+      "Histoire de pharmacie"
+    ],
+    "2": [
+      "Chimie minérale",
+      "Chimie analytique",
+      "Physiopathologie",
+      "Biochimie",
+      "Génétique",
+      "Biophysique",
+      "Botanique",
+      "Anglais"
+    ],
+    "3": [
+      "Chimie thérapeutique",
+      "Chimie analytique",
+      "Pharmacologie",
+      "Pharmacognosie",
+      "Pharmacie galénique",
+      "Sémiologie"
+    ],
+    "4": [
+      "Microbiologie",
+      "Parasitologie",
+      "Immunologie",
+      "Hemobiologie",
+      "Biochimie"
+    ],
+    "5": [
+      "Toxicologie",
+      "Épidémiologie",
+      "Hydro-Bromatologie",
+      "Pharmacie clinique",
+      "Pharmacie industrielle",
+      "Pharmacie hospitalière",
+      "Gestion pharmaceutique",
+      "Droit pharmaceutique"
+    ]
+  },
+
+  "pharmacie_auxiliaire": {
+    "1": [
+      "Chimie générale 01",
+      "Chimie organique",
+      "Physique",
+      "Biologie végétale",
+      "Cytologie",
+      "Histologie",
+      "Biostatistiques",
+      "Logiciels et outils informatiques",
+      "Terminologie médico-pharmaceutique",
+      "Anglais niveau 01",
+      "Chimie générale 02",
+      "Chimie inorganique",
+      "Anatomie et physiopathologie",
+      "Taxonomie et systématique végétale",
+      "Méthodes chimiques",
+      "Méthodes physiques",
+      "Histoire des sciences médicales et pharmaceutiques"
+    ],
+    "2": [
+      "Substances bioactives à intérêt thérapeutique",
+      "Pharmacologie générale",
+      "Sciences biologiques 01",
+      "Compléments alimentaires",
+      "Méthodes séparatives",
+      "Méthodes spectrales",
+      "Opérations pharmaceutiques",
+      "Bonnes pratiques",
+      "Anglais niveau 02",
+      "Phytothérapie et aromathérapie",
+      "Pharmacologie spéciale",
+      "Sciences biologiques 02",
+      "Analyses biologiques",
+      "Formes pharmaceutiques",
+      "Normes et guidelines",
+      "Logiciels de gestion",
+      "Stérilisation et désinfection"
+    ],
+    "3": [
+      "Gestion pharmaceutique et comptabilité",
+      "Production de santé",
+      "Bonnes pratiques de préparation",
+      "Bonne exécution des ordonnances et des analyses",
+      "Assurance qualité",
+      "HSE – Gestion des risques",
+      "Législation et code du travail",
+      "Gestes sanitaires d’urgence",
+      "Langue au choix"
+    ]
+  },
+
+  "pharmacie_industrielle": {
+    "1": [
+      "Chimie générale 01",
+      "Chimie organique",
+      "Physique",
+      "Biologie végétale",
+      "Cytologie",
+      "Histologie",
+      "Biostatistiques",
+      "Logiciels et outils informatiques",
+      "Terminologie médico-pharmaceutique",
+      "Anglais niveau 01",
+      "Chimie générale 02",
+      "Chimie inorganique",
+      "Anatomie et physiopathologie",
+      "Taxonomie et systématique végétale",
+      "Méthodes chimiques",
+      "Méthodes physiques",
+      "Histoire des sciences médicales et pharmaceutiques"
+    ],
+    "2": [
+      "Méthodes séparatives",
+      "Méthodes spectrales",
+      "Opérations pharmaceutiques",
+      "Bonnes pratiques",
+      "Anglais niveau 02",
+      "Phytothérapie et aromathérapie",
+      "Pharmacologie spéciale",
+      "Sciences biologiques 02",
+      "Dermo-cosmétologie",
+      "Analyses biologiques",
+      "Formes pharmaceutiques",
+      "Normes et guidelines"
+    ],
+    "3": [
+      "Biotechnologie",
+      "Contrôle de qualité",
+      "Économie de la santé",
+      "Gestes sanitaires d’urgence",
+      "HSE – Gestion des risques",
+      "Production pharmaceutique",
+      "Législation et code du travail",
+      "Langue au choix",
+      "Management de la qualité",
+      "Métrologie – Qualification – Validation"
+    ]
+  }
+}
