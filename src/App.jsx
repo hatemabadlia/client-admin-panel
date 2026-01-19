@@ -14,6 +14,7 @@ import AddQSM from './pages/AddQSM';
 import AddTDTP from './pages/tdtp';
 import AdminLogin from './components/AdminLogin'; // ✅ استيراد صفحة تسجيل الدخول
 import AdminRoute from './components/AdminRoute'; // ✅ استيراد المسار المحمي
+import GeneralStats from './pages/genralStat';
 
 function App() {
   return (
@@ -31,6 +32,7 @@ function App() {
         <Route path="/admin/courses" element={<AdminRoute element={Courses} />} />
         <Route path='/admin/generate-code' element={<AdminRoute element={GenerateCode} />} />
         <Route path="/admin/add-tdtp" element={<AdminRoute element={AddTDTP} />} />
+        <Route path="/admin/comptabilite" element={<AdminRoute element={GeneralStats} />} />
         
         {/* ✅ المسارات الأخرى */}
         <Route path="/" element={<AdminHome />} /> 
